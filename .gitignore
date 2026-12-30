@@ -1,0 +1,17 @@
+node_modules/
+.tmp/
+.cache/
+.local/
+.tools/
+.venv/
+.playwright-mcp/
+.vercel/
+.env
+agents/
+AGENTS.md
+*.png
+*.svg
+!public_html/assets/*.png
+!public_html/assets/logo.svg
+!public_html/assets/demo-qr.svg
+!public_html/assets/bank/*.png
